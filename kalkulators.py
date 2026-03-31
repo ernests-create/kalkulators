@@ -7,7 +7,7 @@ import tkinter as tk
 mansLogs=Tk()
 mansLogs.title("kalkulators")
 
-def btnClick(number):
+def btnClick(number): 
     CURRENT=e.get() #nolasa esošo skaitli
     e.delete(0,END) # nodzēš
     newNumber=str(CURRENT)+str(number)
@@ -91,6 +91,7 @@ def logoritms():
 
 
 #==============================================================================
+#define un ievadi pogas
 btn0=Button(mansLogs, text="0",padx="40",pady="20",bd=10, font=('arial black',15), fg="black", bg="cyan", command=lambda:btnClick(0))
 btn1=Button(mansLogs, text="1",padx="40",pady="20",bd=10,font=('arial black',15),fg="black", bg="cyan", command=lambda:btnClick(1))
 btn2=Button(mansLogs, text="2",padx="40",pady="20",bd=10,font=('arial black',15),fg="black", bg="cyan", command=lambda:btnClick(2))
