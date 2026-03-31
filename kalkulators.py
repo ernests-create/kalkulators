@@ -1,4 +1,4 @@
-from math import*
+from math import* #ievada matematikas gramatu
 import numbers
 import string
 from tkinter import*
@@ -15,7 +15,7 @@ def btnClick(number):
     return 0
 
 def Equals():
-    global num2
+    global num2 #ievada mainigos skaitlus
     global num1
     num2=(float(e.get()))
     result=0
